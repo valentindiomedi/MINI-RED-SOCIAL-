@@ -1,0 +1,26 @@
+
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; }
+body { margin: 0; background: #0b0e14; color: #e6ebf0; }
+a { color: #9cdcfe; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 960px; margin: 0 auto; padding: 1rem; }
+.card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 1rem; margin: 0.5rem 0; }
+.btn { background: #2563eb; color: white; border: none; padding: 0.6rem 1rem; border-radius: 8px; cursor: pointer; }
+.btn.secondary { background: #334155; }
+.btn.danger { background: #dc2626; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+input, textarea { width: 100%; padding: 0.6rem; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #e6ebf0; }
+nav { background: #111827; border-bottom: 1px solid #1f2937; }
+nav .nav-inner { display:flex; align-items:center; justify-content:space-between; }
+nav .links { display:flex; gap:0.8rem; align-items:center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.muted { color: #a1a1aa; font-size: 0.9rem; }
+.row { display:flex; gap:0.5rem; align-items:center; }
+.spacer { height: 1rem; }
+
+/* Alertas */
+.alert { padding: 0.75rem 1rem; border-radius: 8px; margin: 0.5rem 0; }
+.alert.error { background: #4c1d1d; border: 1px solid #7f1d1d; color: #fee2e2; }
+.alert.warning { background: #78350f; border: 1px solid #92400e; color: #ffedd5; }
+.alert.info { background: #0f172a; border: 1px solid #334155; color: #c7d2fe; }
+
